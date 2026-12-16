@@ -1,0 +1,32 @@
+[
+  {
+    "id": "A",
+    "section": "Brass",
+    "slot": 9
+  },
+  {
+    "id": "B",
+    "section": "Strings",
+    "slot": 9
+  },
+  {
+    "id": "C",
+    "section": "Brass",
+    "slot": 10
+  },
+  {
+    "id": "D",
+    "section": "Strings",
+    "slot": 11
+  },
+  {
+    "id": "E",
+    "section": "Winds",
+    "slot": 9
+  },
+  {
+    "id": "F",
+    "section": "Winds",
+    "slot": 11
+  }
+]
