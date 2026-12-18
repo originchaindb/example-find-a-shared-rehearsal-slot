@@ -1,6 +1,6 @@
 # Find a shared rehearsal slot
 
-**Orchestra planning** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3710) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-shared-rehearsal-slot)
+**Orchestra planning** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3710)
 
 **When can all three sections practise?** An orchestra needs one hour that works for brass, strings and winds. Three messages alone might all come from the same section.
 
